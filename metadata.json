@@ -1,0 +1,6 @@
+{
+  "name": "DevGraph",
+  "description": "Graph-Powered AI Skill Intelligence Platform exploring technology relationships and career skill paths using CognoDB openCypher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE"]
+}
